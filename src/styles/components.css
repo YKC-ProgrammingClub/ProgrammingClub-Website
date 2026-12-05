@@ -44,7 +44,7 @@
   color: var(--warning);
 }
 
-/* Dorian: Filter bar and interactive project controls */
+/* Genti: Filter bar and interactive project controls */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
