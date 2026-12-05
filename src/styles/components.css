@@ -48,6 +48,7 @@
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.5rem;
   margin-bottom: 1.5rem;
 }
@@ -65,6 +66,26 @@
 .filter-btn:hover {
   border-color: var(--accent);
   color: var(--text);
+}
+
+.project-search {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.45rem 0.9rem;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  min-width: 220px;
+}
+
+.project-search:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.card[hidden] {
+  display: none;
 }
 
 /* Sinem & Eda: Member directory card avatar and visual polish */
