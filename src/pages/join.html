@@ -38,7 +38,7 @@
         <!-- Deona: Web3Forms endpoint and form integration -->
         <form class="card form-card" action="https://api.web3forms.com/submit" method="POST">
           <!-- Replace WEB3FORMS_ACCESS_KEY with public Web3Forms key later -->
-          <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY" />
+          <input type="hidden" name="access_key" value="6d05c59f-f11a-4717-adb3-13ce06d7fc8d" />
           <input type="hidden" name="subject" value="New Programming Club Application" />
 
           <div class="form-group">
@@ -63,6 +63,11 @@
           <div class="form-group">
             <label for="motivation">Interests &amp; Why You Want to Join</label>
             <textarea id="motivation" name="motivation" rows="4" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="motivation">Anything Else To Add?</label>
+            <textarea id="additional-info" name="addition" rows="3"></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary">Submit Application</button>
