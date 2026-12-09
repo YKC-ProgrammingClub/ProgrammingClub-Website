@@ -35,20 +35,191 @@
 
     <section class="section">
       <div class="container">
-        <!-- Drin: build out Starter Resources & Wiki structure, guides, and links -->
-        <div class="grid">
+        <nav aria-label="Resource sections">
+          <ul class="resource-nav">
+            <li><a href="#setup" class="btn btn-secondary">Environment Setup</a></li>
+            <li><a href="#git-github" class="btn btn-secondary">Git &amp; GitHub</a></li>
+            <li><a href="#web" class="btn btn-secondary">Web Fundamentals</a></li>
+            <li><a href="#python" class="btn btn-secondary">Python</a></li>
+            <li><a href="#club-workflow" class="btn btn-secondary">Club Git Workflow</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 1. Development Environment Setup -->
+    <section class="section resource-section" id="setup" aria-labelledby="setup-heading">
+      <div class="container">
+        <h2 id="setup-heading">1. Development Environment Setup</h2>
+        <p>A development environment is the set of tools you write and test code with. You only need to
+           set it up once. For web projects you need a code editor, Git, and a modern browser.</p>
+
+        <div class="grid resource-grid">
           <article class="card">
-            <h2>1. Dev Environment Setup</h2>
-            <p>Install VS Code, Git, and a modern browser to start writing and testing code locally.</p>
+            <h3>Quick start checklist</h3>
+            <ol class="resource-steps">
+              <li>Install <strong>Visual Studio Code</strong> (your code editor).</li>
+              <li>Install <strong>Git</strong> (tracks changes to your code).</li>
+              <li>Tell Git who you are, once:
+                <br /><code>git config --global user.name "Your Name"</code>
+                <br /><code>git config --global user.email "you@example.com"</code></li>
+              <li>Clone the club repository (see the Git &amp; GitHub section) and open its folder in VS Code.</li>
+              <li>Open <code>index.html</code> in your browser to see the website. This site is plain HTML, CSS,
+                  and JavaScript, so it needs no build step.</li>
+            </ol>
           </article>
+        </div>
+
+        <h3 class="resource-subheading">Recommended links</h3>
+        <div class="grid" data-resource-category="setup">
+          <noscript><p>Turn on JavaScript to see the resource links in this section.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Git & GitHub Basics -->
+    <section class="section resource-section" id="git-github" aria-labelledby="git-github-heading">
+      <div class="container">
+        <h2 id="git-github-heading">2. Git &amp; GitHub Basics</h2>
+        <p>Git keeps a history of your code so you can experiment safely and work with others.
+           GitHub is the website where we store the club's repositories and review each other's work.</p>
+
+        <div class="grid resource-grid">
           <article class="card">
-            <h2>2. Git &amp; GitHub Basics</h2>
-            <p>Learn how to clone repos, create feature branches, write clean commits, and open Pull Requests.</p>
+            <h3>Key ideas</h3>
+            <dl class="resource-definitions">
+              <dt>Repository</dt>
+              <dd>A project folder together with its full history of changes.</dd>
+              <dt>Clone</dt>
+              <dd>Download a copy of a GitHub repository to your computer.</dd>
+              <dt>Commit</dt>
+              <dd>A saved snapshot of your changes, with a message describing what changed.</dd>
+              <dt>Branch</dt>
+              <dd>A separate line of work, so your changes don't affect <code>main</code> until they are reviewed.</dd>
+              <dt>Pull request (PR)</dt>
+              <dd>A request on GitHub to merge your branch into another branch, so others can review it first.</dd>
+            </dl>
           </article>
+
           <article class="card">
-            <h2>3. Web &amp; Python Fundamentals</h2>
-            <p>Curated beginner tracks for HTML, CSS, JavaScript, and Python.</p>
+            <h3>Basic Git commands</h3>
+            <dl class="resource-definitions">
+              <dt><code>git clone &lt;url&gt;</code></dt>
+              <dd>Copy a repository from GitHub to your computer.</dd>
+              <dt><code>git status</code></dt>
+              <dd>See which files you changed.</dd>
+              <dt><code>git checkout -b &lt;branch-name&gt;</code></dt>
+              <dd>Create a new branch and switch to it.</dd>
+              <dt><code>git add .</code></dt>
+              <dd>Stage all your changes so they are included in the next commit.</dd>
+              <dt><code>git commit -m "message"</code></dt>
+              <dd>Save the staged changes as a commit.</dd>
+              <dt><code>git push -u origin &lt;branch-name&gt;</code></dt>
+              <dd>Upload your branch to GitHub.</dd>
+              <dt><code>git pull origin main</code></dt>
+              <dd>Download the newest changes from <code>main</code>.</dd>
+              <dt><code>git log --oneline</code></dt>
+              <dd>Show a short list of past commits.</dd>
+            </dl>
           </article>
+        </div>
+
+        <h3 class="resource-subheading">Recommended links</h3>
+        <div class="grid" data-resource-category="git-github">
+          <noscript><p>Turn on JavaScript to see the resource links in this section.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Web Development Fundamentals -->
+    <section class="section resource-section" id="web" aria-labelledby="web-heading">
+      <div class="container">
+        <h2 id="web-heading">3. Web Development Fundamentals</h2>
+        <p>Every website is built from three languages: <strong>HTML</strong> for structure and content,
+           <strong>CSS</strong> for appearance and layout, and <strong>JavaScript</strong> for behavior.
+           Learn them in that order. MDN Web Docs is the best reference to keep open while you code.</p>
+
+        <h3 class="resource-subheading">Recommended links</h3>
+        <div class="grid" data-resource-category="web">
+          <noscript><p>Turn on JavaScript to see the resource links in this section.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Python Fundamentals -->
+    <section class="section resource-section" id="python" aria-labelledby="python-heading">
+      <div class="container">
+        <h2 id="python-heading">4. Python Fundamentals</h2>
+        <p>Python is a beginner-friendly language used for scripting, data, automation, and more.
+           Start with the official tutorial, and try small programs of your own as you go.</p>
+
+        <h3 class="resource-subheading">Recommended links</h3>
+        <div class="grid" data-resource-category="python">
+          <noscript><p>Turn on JavaScript to see the resource links in this section.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Programming Club Git Workflow -->
+    <section class="section resource-section" id="club-workflow" aria-labelledby="club-workflow-heading">
+      <div class="container">
+        <h2 id="club-workflow-heading">5. Programming Club Git Workflow</h2>
+        <p><strong>Golden rule: never push directly to <code>main</code>.</strong> All changes go through a
+           branch and a Pull Request. This is a summary; the original documents are linked below.</p>
+
+        <div class="grid resource-grid">
+          <article class="card">
+            <h3>Step by step</h3>
+            <ol class="resource-steps">
+              <li>Sync <code>main</code>: <code>git checkout main</code>, then <code>git pull origin main</code>.</li>
+              <li>Create a branch for your task: <code>git checkout -b &lt;type&gt;/&lt;short-description&gt;</code>.</li>
+              <li>Stage and commit your work: <code>git add .</code>, then <code>git commit -m "feat: add category filter to project showcase"</code>.</li>
+              <li>Push your branch: <code>git push -u origin &lt;your-branch-name&gt;</code>.</li>
+              <li>On GitHub, open a Pull Request from your branch into <code>main</code>, fill out the PR template,
+                  and request a review.</li>
+              <li>After approval and merge, switch back to <code>main</code> and run <code>git pull origin main</code>.</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <h3>Branch names</h3>
+            <p>Use the format <code>&lt;type&gt;/&lt;short-description&gt;</code>, for example
+               <code>feat/project-filter</code>. The documented branch types are:</p>
+            <ul class="resource-steps">
+              <li><code>feat/</code> for new features or sections</li>
+              <li><code>fix/</code> for bug fixes</li>
+              <li><code>style/</code> for CSS, layout, or visual updates</li>
+              <li><code>docs/</code> for documentation or text content updates</li>
+              <li><code>refactor/</code> for code cleanup without changing behavior</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Commit messages</h3>
+            <p>Use the format <code>&lt;type&gt;: &lt;short description&gt;</code>, written in lowercase,
+               in the imperative or present tense. For example, <code>fix: align mobile navbar toggle</code>.</p>
+            <p>Allowed types: <code>feat</code>, <code>fix</code>, <code>style</code>, <code>docs</code>,
+               <code>refactor</code>, <code>test</code>, and <code>chore</code>.
+               Avoid vague messages like "update", "stuff", or "fix bug".</p>
+          </article>
+
+          <article class="card">
+            <h3>Pull requests</h3>
+            <p>Open your PR from your branch into <code>main</code> and fill out the PR template.
+               It asks you to confirm that:</p>
+            <ul class="resource-steps">
+              <li>you created your branch from an updated <code>main</code></li>
+              <li>your commits follow the commit conventions</li>
+              <li>you checked your changes on desktop and mobile viewports</li>
+              <li>you only modified files relevant to your task</li>
+            </ul>
+            <p>Your PR needs approval before it is merged.</p>
+          </article>
+        </div>
+
+        <h3 class="resource-subheading">Read the original documents</h3>
+        <div class="grid" data-resource-category="club-workflow">
+          <noscript><p>Turn on JavaScript to see the links in this section.</p></noscript>
         </div>
       </div>
     </section>
@@ -60,5 +231,8 @@
       <a href="https://github.com/YKC-ProgrammingClub/ProgrammingClub-Website" target="_blank" rel="noopener">GitHub Repository</a>
     </div>
   </footer>
+  <!-- The data file must load before the script that uses it -->
+  <script src="../data/resources.js"></script>
+  <script src="../scripts/resources.js"></script>
 </body>
 </html>
